@@ -67,6 +67,7 @@ This project provides meaningful insights into bank customer behavior and helps 
 ---
 
 ## 8.Screenshot 
+[https://github.com/SurabhiS282/BANK-CUSTOMERS-DATA-ANALYSIS/blob/main/Snapshot%20of%20Dashboard%20Bank.png]
 
 
 ## 9. Author
